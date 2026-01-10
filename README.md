@@ -162,12 +162,6 @@ python train_dqn.py --mode eval --checkpoint 4000 --eval-episodes 10
 python train_dqn.py --mode eval --checkpoint best --no-render
 ```
 
-### Train + Eval
-
-```bash
-python train_dqn.py --mode both --episodes 5000
-```
-
 ## Tham số dòng lệnh
 
 | Tham số | Mặc định | Mô tả |
@@ -183,87 +177,5 @@ python train_dqn.py --mode both --episodes 5000
 
 ---
 
-## Cấu hình (Config class trong train_dqn.py)
-
-### Environment
-
-| Tham số | Giá trị | Mô tả |
-|---------|---------|-------|
-| `NUM_SNAKES` | 4 | Số lượng rắn trong game |
-| `HEIGHT` | 20 | Chiều cao bản đồ |
-| `WIDTH` | 20 | Chiều rộng bản đồ |
-| `SNAKE_LENGTH` | 5 | Độ dài ban đầu của rắn |
-| `VISION_RANGE` | 5 | Tầm nhìn của rắn. `None` = toàn bản đồ, `5` = vùng 11x11 |
-
-### Training Hyperparameters
-
-| Tham số | Giá trị | Mô tả |
-|---------|---------|-------|
-| `NUM_EPISODES` | 5000 | Tổng số episodes training |
-| `MAX_STEPS_PER_EPISODE` | 500 | Số bước tối đa mỗi episode |
-| `BATCH_SIZE` | 64 | Kích thước batch khi sample từ buffer |
-| `GAMMA` | 0.99 | Discount factor - độ quan trọng của reward tương lai |
-| `LR` | 1e-4 | Learning rate của optimizer |
-
-### Epsilon-Greedy
-
-| Tham số | Giá trị | Mô tả |
-|---------|---------|-------|
-| `EPSILON_START` | 1.0 | Epsilon ban đầu (100% random) |
-| `EPSILON_END` | 0.05 | Epsilon tối thiểu (5% random) |
-| `EPSILON_DECAY` | 0.9995 | Hệ số giảm epsilon mỗi episode |
-
-**Công thức:** `epsilon = max(EPSILON_END, epsilon * EPSILON_DECAY)`
-
-### Replay Buffer
-
-| Tham số | Giá trị | Mô tả |
-|---------|---------|-------|
-| `BUFFER_SIZE` | 100000 | Dung lượng tối đa của buffer |
-| `MIN_BUFFER_SIZE` | 1000 | Số sample tối thiểu trước khi bắt đầu học |
-
-### Target Network
-
-| Tham số | Giá trị | Mô tả |
-|---------|---------|-------|
-| `TARGET_UPDATE_FREQ` | 100 | Số episodes giữa mỗi lần cập nhật target network |
-
-### Reward Shaping
-
-**Default Preset** (cho early training 0-5000 eps):
-
-| Tham số | Giá trị | Mô tả |
-|---------|---------|-------|
-| `fruit` | +1.0 | Thưởng khi ăn trái cây |
-| `kill` | +2.0 | Thưởng khi giết rắn khác |
-| `lose` | -1.0 | Phạt khi chết |
-| `win` | +0.5 | Thưởng khi thắng game |
-| `time` | +0.01 | Thưởng nhỏ mỗi step sống sót |
-
-**Late Training Preset** (cho late training 5000+ eps, giảm tự hủy):
-
-| Tham số | Giá trị | Mô tả |
-|---------|---------|-------|
-| `fruit` | +1.0 | Thưởng khi ăn trái cây |
-| `kill` | +2.0 | Thưởng khi giết rắn khác |
-| `lose` | -1.5 | Phạt chết nặng hơn |
-| `win` | +0.5 | Thưởng khi thắng game |
-| `time` | 0.0 | Tắt time reward - tập trung vào quality |
-
-**Early Death Penalty:**
-- `EARLY_DEATH_THRESHOLD`: 10 steps
-- `EARLY_DEATH_PENALTY`: -1.0 (phạt thêm nếu chết trong 10 bước đầu)
-
-### Checkpoint Strategy
-
-| Tham số | Giá trị | Mô tả |
-|---------|---------|-------|
-| `SAVE_FREQ` | 500 | Lưu checkpoint định kỳ mỗi N episodes |
-| `SAVE_BEST_ONLY` | True | Chỉ lưu best model khi có cải thiện |
-| `KEEP_LAST_N` | 3 | Giữ lại N checkpoint gần nhất, xóa cũ |
-| `SAVE_DIR` | `checkpoints` | Thư mục lưu checkpoint |
-| `RESUME_FROM` | None | Episode để resume (set qua `--resume`) |
-
----
 
 
