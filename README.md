@@ -1,7 +1,8 @@
 # Hướng dẫn cài đặt môi trường MARL-Snake
 
 
-https://github.com/user-attachments/assets/536e390d-60a4-46ae-9406-61f94bdb8090
+https://github.com/user-attachments/assets/c4c741d3-f789-4729-8bcb-f34b39647732
+
 
 
 **1. Clone repository**
