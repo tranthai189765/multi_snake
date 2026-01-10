@@ -51,9 +51,37 @@ Môi trường **MARL-Snake** tuân theo các luật sau:
   Nếu **đầu rắn** va chạm với **tường / biên bản đồ**, rắn sẽ **chết**.
 
 
-**Dạng quan sát (Observation Types)**
+## 👁️ Dạng quan sát (Observation Types)
 
-Quan sát được thể hiện dưới dạng lưới hình ảnh (image grid) theo thứ tự NHWC. (Batch_size - Height - Width - Channel)
+Mỗi tác tử quan sát môi trường dưới dạng **lưới hình ảnh (image grid)** với định dạng **NHWC**  
+*(Batch Size × Height × Width × Channel)*.
+
+Tổng cộng **8 kênh quan sát** được định nghĩa như sau:
+
+- 🧱 **Wall**  
+  Vị trí các ô biên *(tường)* của bản đồ.
+
+- 🍎 **Fruit**  
+  Vị trí các quả thức ăn.
+
+- 🐍👤 **Other Head**  
+  Vị trí **đầu** của các con rắn khác.
+
+- 🐍➖ **Other Body**  
+  Vị trí **thân** của các con rắn khác.
+
+- 🐍🔚 **Other Tail**  
+  Vị trí **đuôi** của các con rắn khác.
+
+- 🤖🧠 **My Head**  
+  Vị trí **đầu** của chính tác tử.
+
+- 🤖➖ **My Body**  
+  Vị trí **thân** của chính tác tử.
+
+- 🤖🔚 **My Tail**  
+  Vị trí **đuôi** của chính tác tử.
+
 
 # Ví dụ khởi tạo môi trường
 ```
