@@ -56,6 +56,8 @@ Môi trường **MARL-Snake** tuân theo các luật sau:
 Mỗi tác tử quan sát môi trường dưới dạng **lưới hình ảnh (image grid)** với định dạng **NHWC**  
 *(Batch Size × Height × Width × Channel)*.
 
+<img width="1173" height="745" alt="image" src="https://github.com/user-attachments/assets/99cdb727-df96-4918-a152-f51d9393f641" />
+
 Tổng cộng **8 kênh quan sát** được định nghĩa như sau:
 
 - 🧱 **Wall**  
