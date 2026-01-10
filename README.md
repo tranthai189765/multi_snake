@@ -78,22 +78,44 @@ Tổng cộng **8 kênh quan sát** được định nghĩa như sau:
 | 7 | 🤖➖ **My Body** | Vị trí **thân** của chính tác tử |
 | 8 | 🤖🔚 **My Tail** | Vị trí **đuôi** của chính tác tử |
 
-# Ví dụ khởi tạo môi trường
-```
+## 🚀 Ví dụ khởi tạo môi trường
+
+Dưới đây là ví dụ minh họa cách khởi tạo môi trường **Multi-Agent Snake** với các tham số cơ bản:
+
+```python
 import gym
 import marlenv
 from marlenv.marlenv.wrappers import make_snake, RenderGUI
+
+# Định nghĩa hàm thưởng
+REWARD_DICT = {
+    'fruit': 1.0,   # Thưởng khi ăn fruit
+    'kill': 0.0,    # Thưởng khi loại rắn khác
+    'lose': 0.0,    # Phạt khi thua
+    'win': 0.0,     # Thưởng khi thắng
+    'time': 0.0,    # Thưởng theo thời gian
+}
+
+# Khởi tạo môi trường
 env, obs_shape, action_shape, properties = make_snake(
-    num_envs=1,      # Số lượng môi trường
-    height=20,       # Chiều cao bản đồ
-    width=20,        # Chiều rộng bản đồ
-    num_snakes=4,    # Số lượng rắn trên bản đồ
-    snake_length=3,  # Độ dài khởi tạo của rắn
-    vision_range=5,  # Tầm nhìn (nếu None thì trả về toàn bản đồ)
-    frame_stack=1,   # Số lượng khung quan sát được stack lại
+    num_envs=1,              # Số lượng môi trường song song
+    height=20,               # Chiều cao bản đồ
+    width=20,                # Chiều rộng bản đồ
+    num_snakes=4,            # Số lượng rắn trên bản đồ
+    snake_length=3,          # Độ dài khởi tạo của mỗi rắn
+    vision_range=5,          # Tầm nhìn (None nếu quan sát toàn bản đồ)
+    frame_stack=1,           # Số khung quan sát được stack
+    reward_dict=REWARD_DICT, # Cấu hình hàm thưởng cho môi trường
+    render_mode=True         # Bật chế độ render để hiển thị môi trường khi chạy
 )
 
-env = RenderGUI(env)
+# Wrapper hiển thị và lưu video
+env = RenderGUI(
+    env,
+    save_video=True,
+    video_path="battle_results_4.mp4",
+    fps=15
+)
 ```
 
 **Các giá trị trả về gồm:**
@@ -117,11 +139,6 @@ properties: dict chứa thông tin:
 + discrete: True nếu không gian hành động là rời rạc
 
 + action_info: {action_high, action_low} nếu là liên tục hoặc {action_n} nếu là rời rạc
-
-**Lưu ý: Để render được môi trường thì mng cần bọc env như này nhé, cái này Thái mới thêm:** 
-```
-env = RenderGUI(env)
-```
 
 # Hàm thưởng tùy chỉnh (Custom Reward Function)
 
