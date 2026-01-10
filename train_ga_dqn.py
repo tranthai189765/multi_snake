@@ -23,6 +23,7 @@ import numpy as np
 import neat
 import pickle
 from marlenv.marlenv.wrappers import make_snake
+import argparse
 
 # ================= CONFIGURATION =================
 CHECKPOINT_DQN_PATH = "checkpoints/shared_model_15500.pth"
@@ -502,8 +503,42 @@ def render_winner(dqn_checkpoint, winner_pickle, neat_cfg_path=None, episodes=1,
     except:
         pass
 
+def main():
+    parser = argparse.ArgumentParser(description="Train or render GA/NEAT model")
 
-if __name__ == '__main__':
-    # run_neat()
-    # after training, call `render_winner(CHECKPOINT_DQN_PATH, RESULT_FILENAME, NEAT_CONFIG_FILENAME, episodes=3, render=True)`
-    render_winner(CHECKPOINT_DQN_PATH, RESULT_FILENAME, NEAT_CONFIG_FILENAME, episodes=1, render=True)
+    parser.add_argument(
+        "--train",
+        action="store_true",
+        help="Train GA/NEAT model"
+    )
+
+    parser.add_argument(
+        "--episodes",
+        type=int,
+        default=1,
+        help="Number of episodes for rendering"
+    )
+
+    parser.add_argument(
+        "--render",
+        action="store_true",
+        help="Render environment when running winner"
+    )
+
+    args = parser.parse_args()
+
+    if args.train:
+        print("[INFO] Training GA/NEAT model...")
+        run_neat()
+    else:
+        print("[INFO] Rendering trained model...")
+        render_winner(
+            CHECKPOINT_DQN_PATH,
+            RESULT_FILENAME,
+            NEAT_CONFIG_FILENAME,
+            episodes=args.episodes,
+            render=args.render
+        )
+        
+if __name__ == "__main__":
+    main()
