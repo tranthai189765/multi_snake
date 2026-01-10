@@ -1,10 +1,8 @@
 # Hướng dẫn cài đặt môi trường MARL-Snake
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=hGXjwy8Q1eM">
-    <img src="https://img.youtube.com/vi/hGXjwy8Q1eM/maxresdefault.jpg" width="900" alt="Watch the Demo"/>
-  </a>
-</p>
+
+[![Watch the video](https://img.youtube.com/vi/hGXjwy8Q1eM/maxresdefault.jpg)](https://www.youtube.com/watch?v=hGXjwy8Q1eM)
+
 
 **1. Clone repository**
 ```
