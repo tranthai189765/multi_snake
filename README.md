@@ -152,14 +152,13 @@ custom_reward_func = {
     'time': 0.0,   # Thưởng theo thời gian sống sót
     'win': 0.0     # Thưởng khi là rắn cuối cùng còn sống
 }
-
 ```
 
 Mỗi phần thưởng có thể là số thực dương hoặc âm, tùy ý người dùng.
 
 # DQN Training
 
-Baseline Deep Q-Learning (DQN) cho môi trường Multi-Agent Snake. Mỗi agent (rắn) có một mạng DQN riêng và học độc lập (Independent Q-Learning).
+Baseline Deep Q-Learning (DQN) cho môi trường Multi-Agent Snake. Các agent (rắn) dùng chung một mạng DQN và học theo cơ chế **Centralized Learning**
 
 ## Cài đặt thêm
 
