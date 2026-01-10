@@ -30,6 +30,10 @@ pip install torch tensorboard neat-python opencv-python
 
 Sau khi hoàn tất, chạy file test_env.py để kiểm tra môi trường hoạt động đúng.
 
+```
+python test_env.py
+```
+
 **Ghi chú**
 
 Nếu bạn muốn cài lại môi trường (ví dụ sau khi update render hoặc code mới), chỉ cần thực hiện:
