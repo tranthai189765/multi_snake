@@ -34,25 +34,22 @@ Sau khi hoàn tất, chạy file kiểm thử để kiểm tra môi trường ho
 python test_env.py
 ```
 
-# Luật chơi (Rules)
+## 🎮 Luật chơi (Game Rules)
 
-Nhiều rắn (snakes) sẽ chiến đấu trên một bản đồ dạng lưới có kích thước cố định.
+Môi trường **MARL-Snake** tuân theo các luật sau:
 
-Mỗi con rắn được sinh ra tại một vị trí ngẫu nhiên với hướng di chuyển ban đầu ngẫu nhiên khi gọi reset().
+- 🍎 **Ăn fruit**  
+  Khi rắn ăn được một quả *(fruit)*, **độ dài của rắn sẽ tăng lên**.
 
-Bản đồ có thể được khởi tạo với các bức tường khác nhau tùy vào cài đặt môi trường.
+- 🐍💥 **Va chạm với rắn khác**  
+  Nếu **đầu rắn** va chạm với **đầu hoặc thân** của một con rắn khác, rắn đó **bị loại khỏi môi trường**.
 
-Rắn sẽ chết nếu đầu của nó va chạm với tường hoặc thân của rắn khác.
+- 🔁☠️ **Tự va chạm**  
+  Nếu **đầu rắn** va chạm với **chính thân hoặc đuôi của mình**, rắn sẽ **chết ngay lập tức**.
 
-Rắn gây ra cái chết sẽ nhận thưởng “kill”,
+- 🧱☠️ **Va chạm biên bản đồ**  
+  Nếu **đầu rắn** va chạm với **tường / biên bản đồ**, rắn sẽ **chết**.
 
-Rắn chết sẽ nhận phạt “lose”.
-
-Nếu nhiều rắn va đầu vào nhau cùng lúc, tất cả đều chết mà không nhận điểm kill.
-
-Khi chỉ còn một rắn sống sót, nó sẽ nhận thưởng “win” cho mỗi đơn vị thời gian sống sót thêm.
-
-Rắn lớn thêm 1 pixel khi ăn được trái cây (fruit).
 
 **Dạng quan sát (Observation Types)**
 
