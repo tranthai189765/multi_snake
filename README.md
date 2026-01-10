@@ -245,5 +245,11 @@ python infer.py
 python ui_v4.py 
 ```
 
+<img width="1116" height="767" alt="image" src="https://github.com/user-attachments/assets/46b75a24-b554-4ee8-9a42-cde810661428" />
+
+<img width="1116" height="766" alt="image" src="https://github.com/user-attachments/assets/7a2826c1-3436-4ff9-b2c3-973d35cfb924" />
+
+
+
 
 
