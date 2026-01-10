@@ -223,4 +223,27 @@ python train_neat.py --mode eval --episodes 50
 # Render (demo / debug)
 python train_ga.py --mode render --episodes 3
 ```
+# PPO Training
+
+## Các lệnh chạy
+
+### Training
+
+```bash
+cd ppo
+python train.py 
+```
+
+### Evaluation
+
+```bash
+cd ppo
+python infer.py 
+```
+## Hiển thị giao diện người dùng 
+```bash
+python ui_v4.py 
+```
+
+
 
