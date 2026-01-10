@@ -153,7 +153,6 @@ custom_reward_func = {
     'win': 0.0     # Thưởng khi là rắn cuối cùng còn sống
 }
 
-env = gym.make('snake-v1', reward_func=custom_reward_func)
 ```
 
 Mỗi phần thưởng có thể là số thực dương hoặc âm, tùy ý người dùng.
