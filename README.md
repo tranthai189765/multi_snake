@@ -205,6 +205,22 @@ python train_dqn.py --mode eval --checkpoint best --no-render
 | `--no-render` | `False` | Tắt render khi eval |
 
 ---
+# NEAT Training
 
+## Các lệnh chạy
 
+### Training
+
+```bash
+python train_neat.py --train
+```
+
+### Evaluation
+
+```bash
+# Không render – dùng để báo cáo số liệu
+python train_neat.py --mode eval --episodes 50
+# Render (demo / debug)
+python train_ga.py --mode render --episodes 3
+```
 
