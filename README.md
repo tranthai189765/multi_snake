@@ -1,3 +1,10 @@
+# 🐍 Multi-Agent Snake Game
+
+**Multi-Agent Snake Game** là một dự án nghiên cứu và thực nghiệm nhằm **ứng dụng Học Tăng Cường (Reinforcement Learning)** và **Tính Toán Tiến Hóa (Evolutionary Computation)** để giải quyết bài toán **Multi-Agent Snake Game**.
+
+📂 Toàn bộ **báo cáo**, **slide thuyết trình** và **video demo** của dự án có thể được truy cập tại:  
+👉 https://drive.google.com/drive/folders/19IL5yRXh1VLVJcgOy8d691f4x73CYn7i?usp=sharing
+
 # Hướng dẫn cài đặt môi trường MARL-Snake
 
 
