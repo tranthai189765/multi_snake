@@ -28,20 +28,11 @@ pip install torch tensorboard neat-python opencv-python
 
 **5. Kiểm tra cài đặt**
 
-Sau khi hoàn tất, chạy file test_env.py để kiểm tra môi trường hoạt động đúng.
+Sau khi hoàn tất, chạy file kiểm thử để kiểm tra môi trường hoạt động đúng.
 
 ```
 python test_env.py
 ```
-
-**Ghi chú**
-
-Nếu bạn muốn cài lại môi trường (ví dụ sau khi update render hoặc code mới), chỉ cần thực hiện:
-```
-pip uninstall marlenv
-```
-
-Sau đó làm lại các bước 2 → 4 ở trên.
 
 # Luật chơi (Rules)
 
