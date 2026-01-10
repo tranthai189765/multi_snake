@@ -7,7 +7,7 @@ https://github.com/user-attachments/assets/c4c741d3-f789-4729-8bcb-f34b39647732
 
 **1. Clone repository**
 ```
-git clone https://github.com/tranthai189765/MARL-Snake.git
+git clone https://github.com/tranthai189765/multi_snake.git
 ```
 **2. Di chuyển vào thư mục môi trường**
 ```
