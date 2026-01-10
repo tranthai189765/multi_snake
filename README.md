@@ -176,9 +176,6 @@ python train_dqn.py --mode train --episodes 5000
 
 # Resume training từ checkpoint (preset mặc định)
 python train_dqn.py --mode train --episodes 10000 --resume 4000
-
-# Resume với late_training preset (giảm tự hủy đầu game)
-python train_dqn.py --mode train --episodes 10000 --resume 5000 --reward-preset late_training
 ```
 
 ### Evaluation
