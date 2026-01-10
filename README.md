@@ -1,6 +1,6 @@
 # Hướng dẫn cài đặt môi trường MARL-Snake
 
-<img width="599" height="591" alt="snake_img (2)" src="https://github.com/user-attachments/assets/7a2cfd3c-99d9-4ea7-b018-781d33cb0780" />
+![Adobe Express - battle_results_4](https://github.com/user-attachments/assets/14622c86-ccce-4ac7-8926-154bf3f8f2f5)
 
 **1. Clone repository**
 ```
