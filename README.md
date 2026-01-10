@@ -240,14 +240,33 @@ python train.py
 cd ppo
 python infer.py 
 ```
-# Hiển thị giao diện người dùng 
+# 🎮 Giao diện người dùng
+
 ```bash
 python ui_v4.py 
 ```
+Giao diện hỗ trợ **hai chế độ hoạt động**:
 
-<img width="1116" height="767" alt="image" src="https://github.com/user-attachments/assets/46b75a24-b554-4ee8-9a42-cde810661428" />
+### ⚔️ Battle Arena
+- Các agent được điều khiển bởi **những thuật toán khác nhau**
+- Thi đấu trực tiếp với nhau trong **cùng một môi trường**
+- Phù hợp để **so sánh hiệu năng giữa các thuật toán**
 
-<img width="1116" height="766" alt="image" src="https://github.com/user-attachments/assets/7a2826c1-3436-4ff9-b2c3-973d35cfb924" />
+**Hình 1. Giao diện Battle Arena**
+
+<img width="1116" height="767" alt="Battle Arena UI" src="https://github.com/user-attachments/assets/46b75a24-b554-4ee8-9a42-cde810661428" />
+
+---
+
+### 🐜 Swarm
+- Tất cả agent được điều khiển bởi **cùng một thuật toán**
+- Các agent **tương tác và phối hợp đồng thời** trong môi trường chung
+- Phù hợp để phân tích **hành vi tập thể (swarm behavior)**
+
+**Hình 2. Giao diện Swarm**
+
+<img width="1116" height="766" alt="Swarm UI" src="https://github.com/user-attachments/assets/7a2826c1-3436-4ff9-b2c3-973d35cfb924" />
+
 
 
 
