@@ -118,27 +118,26 @@ env = RenderGUI(
 )
 ```
 
-**Các giá trị trả về gồm:**
+## 📦 Các giá trị trả về
 
-env: đối tượng môi trường
+| Thành phần | Kiểu dữ liệu | Mô tả |
+|-----------|-------------|-------|
+| 🧠 **env** | Environment | Đối tượng môi trường đã được khởi tạo |
+| 👁️ **observation_space** | Space | Không gian quan sát sau khi được xử lý |
+| 🎮 **action_space** | Space | Không gian hành động của tác tử |
+| 🧾 **properties** | dict | Tập các thông tin cấu hình của môi trường |
 
-observation_space: không gian quan sát đã được xử lý
+### 📑 Chi tiết `properties`
 
-action_space: không gian hành động
+| Thuộc tính | Mô tả |
+|-----------|------|
+| `high` | Giá trị quan sát tối đa |
+| `low` | Giá trị quan sát tối thiểu |
+| `num_envs` | Số lượng môi trường |
+| `num_snakes` | Số lượng rắn được sinh ra |
+| `discrete` | `True` nếu không gian hành động là rời rạc |
+| `action_info` | `{action_high, action_low}` nếu hành động liên tục hoặc `{action_n}` nếu hành động rời rạc |
 
-properties: dict chứa thông tin:
-
-+ high: giá trị quan sát tối đa
-
-+ low: giá trị quan sát tối thiểu
-
-+ num_envs: số lượng môi trường
-
-+ num_snakes: số rắn được sinh ra
-
-+ discrete: True nếu không gian hành động là rời rạc
-
-+ action_info: {action_high, action_low} nếu là liên tục hoặc {action_n} nếu là rời rạc
 
 # Hàm thưởng tùy chỉnh (Custom Reward Function)
 
