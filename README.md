@@ -60,30 +60,16 @@ Mỗi tác tử quan sát môi trường dưới dạng **lưới hình ảnh (i
 
 Tổng cộng **8 kênh quan sát** được định nghĩa như sau:
 
-- 🧱 **Wall**  
-  Vị trí các ô biên *(tường)* của bản đồ.
-
-- 🍎 **Fruit**  
-  Vị trí các quả thức ăn.
-
-- 🐍👤 **Other Head**  
-  Vị trí **đầu** của các con rắn khác.
-
-- 🐍➖ **Other Body**  
-  Vị trí **thân** của các con rắn khác.
-
-- 🐍🔚 **Other Tail**  
-  Vị trí **đuôi** của các con rắn khác.
-
-- 🤖🧠 **My Head**  
-  Vị trí **đầu** của chính tác tử.
-
-- 🤖➖ **My Body**  
-  Vị trí **thân** của chính tác tử.
-
-- 🤖🔚 **My Tail**  
-  Vị trí **đuôi** của chính tác tử.
-
+| Kênh | Tên kênh | Mô tả |
+|-----:|----------|-------|
+| 1 | 🧱 **Wall** | Vị trí các ô biên *(tường)* của bản đồ |
+| 2 | 🍎 **Fruit** | Vị trí các quả thức ăn |
+| 3 | 🐍👤 **Other Head** | Vị trí **đầu** của các con rắn khác |
+| 4 | 🐍➖ **Other Body** | Vị trí **thân** của các con rắn khác |
+| 5 | 🐍🔚 **Other Tail** | Vị trí **đuôi** của các con rắn khác |
+| 6 | 🤖🧠 **My Head** | Vị trí **đầu** của chính tác tử |
+| 7 | 🤖➖ **My Body** | Vị trí **thân** của chính tác tử |
+| 8 | 🤖🔚 **My Tail** | Vị trí **đuôi** của chính tác tử |
 
 # Ví dụ khởi tạo môi trường
 ```
