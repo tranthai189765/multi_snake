@@ -30,7 +30,7 @@ pip install gym==0.23.1
 ```
 
 ```
-pip install torch tensorboard neat-python opencv-python
+pip install torch tensorboard neat-python opencv-python gdown
 ```
 
 **5. Kiểm tra cài đặt**
